@@ -1,0 +1,2 @@
+# Translate proxy
+[proxy](javascript:( function () { var js = document.createElement('script'); js.setAttribute('type', 'text/javascript'); js.setAttribute('id', 'translateproxy script'); js.setAttribute('src', 'https://raw.githubusercontent.com/karstenes/translateproxy/release/translateproxy.js'); document.head.appendChild(js); }() );)
